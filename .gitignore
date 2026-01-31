@@ -23,3 +23,5 @@ dist-ssr
 .env
 supabase
 src/components_bkp 
+github_ssh_key.pub
+github_ssh_key

@@ -1,11 +1,11 @@
 import { useEffect, useState } from 'react';
 import { supabase } from './lib/supabase';
 import { Contest, ContestWithDetails, ContestQuestion, ContestParticipant, getContestState } from './types/contest';
-import ActiveContests from './components_bkp/ActiveContests';
-import CreateContest from './components_bkp/CreateContest';
-import PastContests from './components_bkp/PastContests';
-import UpcomingContests from './components_bkp/UpcomingContests';
-import ContestDetailModal from './components_bkp/ContestDetailModal';
+import ActiveContests from './components/ActiveContests';
+import CreateContest from './components/CreateContest';
+import PastContests from './components/PastContests';
+import UpcomingContests from './components/UpcomingContests';
+import ContestDetailModal from './components/ContestDetailModal';
 import { Trophy } from 'lucide-react';
 
 export default function App() {
